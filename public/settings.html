@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate - Settings</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+        <h2>StudyMate</h2>
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="subjects.html">Subjects</a>
+            <a href="tasks.html">Tasks</a>
+            <a href="timetable.html">Timetable</a>
+            <a href="notes.html">Notes</a>
+            <a href="goals.html">Goals</a>
+            <a href="analytics.html">Analytics</a>
+            <a href="study-sessions.html">Study Sessions</a>
+            <a href="settings.html" class="active">Settings</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="dashboard-header">
+            <div>
+                <h1>Settings</h1>
+                <p>Customize your StudyMate experience.</p>
+            </div>
+        </header>
+
+        <section class="dashboard-section">
+
+            <h2>Appearance</h2>
+
+            <form id="settingsForm">
+
+                <div class="form-group">
+                    <label for="theme">Choose Theme</label>
+
+                    <select id="theme">
+                        <option value="light">Light Theme</option>
+                        <option value="dark">Dark Theme</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="notifications">
+                        Enable Notifications
+                    </label>
+                </div>
+
+                <button type="submit">Save Settings</button>
+
+                <p id="settingsMessage"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/app.js"></script>
+<script src="js/settings.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate - Timetable</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2>StudyMate</h2>
+
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="subjects.html">Subjects</a>
+            <a href="tasks.html">Tasks</a>
+            <a href="timetable.html" class="active">Timetable</a>
+            <a href="notes.html">Notes</a>
+            <a href="goals.html">Goals</a>
+            <a href="analytics.html">Analytics</a>
+            <a href="profile.html">My Profile</a>
+            <a href="settings.html">Settings</a>
+            <a href="study-sessions.html">Study Sessions</a>
+        </nav>
+
+        <button id="logoutBtn">Logout</button>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="dashboard-header">
+            <h1>Weekly Timetable</h1>
+            <p>Plan and organize your study sessions.</p>
+        </header>
+
+        <!-- ADD TIMETABLE ENTRY -->
+        <section class="content-card">
+
+            <h2>Add Study Session</h2>
+
+            <form id="timetableForm">
+
+                <label for="subject_id">Subject</label>
+                <select id="subject_id">
+                    <option value="">No Subject</option>
+                </select>
+
+                <label for="day_of_week">Day</label>
+                <select id="day_of_week" required>
+                    <option value="">Select Day</option>
+                    <option>Monday</option>
+                    <option>Tuesday</option>
+                    <option>Wednesday</option>
+                    <option>Thursday</option>
+                    <option>Friday</option>
+                    <option>Saturday</option>
+                    <option>Sunday</option>
+                </select>
+
+                <label for="start_time">Start Time</label>
+                <input type="time" id="start_time" required>
+
+                <label for="end_time">End Time</label>
+                <input type="time" id="end_time" required>
+
+                <label for="topic">Study Topic</label>
+                <input
+                    type="text"
+                    id="topic"
+                    placeholder="Example: Java Programming"
+                >
+
+                <button type="submit">Add Session</button>
+
+                <p id="timetableMessage"></p>
+
+            </form>
+
+        </section>
+
+        <!-- WEEKLY TIMETABLE -->
+        <section class="content-card">
+
+            <h2>My Weekly Schedule</h2>
+
+            <div id="timetableList"></div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/app.js"></script>
+<script src="js/timetable.js"></script>
+
+</body>
+</html>

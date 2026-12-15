@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyMate - Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>StudyMate</h2>
+
+            <nav>
+                <a href="index.html" class="active">Dashboard</a>
+                <a href="subjects.html">Subjects</a>
+                <a href="tasks.html">Tasks</a>
+                <a href="#">Timetable</a>
+                <a href="notes.html">Notes</a>
+                <a href="goals.html">Goals</a>
+                <a href="analytics.html">Analytics</a>
+                <a href="profile.html">My Profile</a>
+                <a href="settings.html">Settings</a>
+                <a href="study-sessions.html">Study Sessions</a>
+            </nav>
+
+            <button id="logoutBtn">Logout</button>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="dashboard-header">
+
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Welcome to your study workspace!</p>
+                </div>
+
+                <div id="currentDate"></div>
+
+            </header>
+
+
+            <!-- Welcome Section -->
+            <section class="welcome-card">
+
+                <h2>Hello, Student! 👋</h2>
+
+                <p>
+                    Stay organized, manage your studies
+                    and achieve your goals.
+                </p>
+
+            </section>
+
+
+            <!-- Statistics -->
+            <section class="stats-container">
+
+                <div class="stat-card">
+                    <h3>Total Subjects</h3>
+                    <p id="totalSubjects">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Pending Tasks</h3>
+                    <p id="pendingTasks">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Completed Tasks</h3>
+                    <p id="completedTasks">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Study Hours</h3>
+                    <p id="studyHours">0</p>
+                </div>
+
+            </section>
+
+
+            <!-- Upcoming Tasks -->
+            <section class="content-card">
+
+                <h2>Upcoming Tasks</h2>
+
+                <p>No upcoming tasks yet.</p>
+
+            </section>
+
+
+            <!-- Study Progress -->
+            <section class="content-card">
+
+                <h2>Study Progress</h2>
+
+                <p>Your study progress will appear here.</p>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/app.js"></script>
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>
