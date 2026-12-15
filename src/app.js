@@ -19,6 +19,7 @@ const analyticsRoutes = require('./routes/analyticsRoutes');
 const studySessionRoutes = require('./routes/studySessionRoutes');
 const settingsRoutes = require('./routes/settingsRoutes');
 const profileRoutes = require('./routes/profileRoutes');
+require('./database/init');
 // Import SQLite session store
 const SQLiteSessionStore = require('./services/sqliteSessionStore');
 
